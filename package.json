@@ -1,0 +1,18 @@
+{
+  "name": "cloudflare-r2-stream-uploader",
+  "version": "1.0.0",
+  "description": "OOM-Proof Direct Stream Uploader to Cloudflare R2",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.550.0",
+    "@aws-sdk/lib-storage": "^3.550.0",
+    "axios": "^1.6.8",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
